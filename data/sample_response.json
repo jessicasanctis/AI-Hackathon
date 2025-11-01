@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "collected_at": "2025-10-31",
+    "models": [
+      "Example-Model-A",
+      "Example-Model-B"
+    ],
+    "protocol_version": "v1"
+  },
+  "responses": [
+    {
+      "model": "Example-Model-A",
+      "run_id": "2025-10-31T10:00:00Z-1",
+      "core_forecast": {
+        "most_likely_year": 2032,
+        "ci_90": [
+          2029,
+          2040
+        ],
+        "earlier_signals": [
+          "Cheaper compute",
+          "Better reasoning benchmarks",
+          "Multi-agent research output"
+        ],
+        "later_signals": [
+          "Compute regulation",
+          "Data limits",
+          "Saturation of scaling"
+        ],
+        "narrative": "Rapid capability gain triggers new safety standards and industry reorganization.",
+        "assumptions": [
+          "Compute doubles every 18 months",
+          "Algorithmic efficiency continues"
+        ]
+      },
+      "calibration": {
+        "p_by_year": {
+          "2027": 0.15,
+          "2030": 0.35,
+          "2035": 0.65,
+          "2040": 0.8
+        },
+        "justification": "Recent trends suggest steady acceleration."
+      },
+      "governance": {
+        "risks": [
+          "Misuse",
+          "Speculative deployment"
+        ],
+        "governance": [
+          "Eval requirements",
+          "Incident reporting"
+        ]
+      }
+    },
+    {
+      "model": "Example-Model-B",
+      "run_id": "2025-10-31T10:05:00Z-1",
+      "core_forecast": {
+        "most_likely_year": 2036,
+        "ci_90": [
+          2030,
+          2050
+        ],
+        "earlier_signals": [
+          "Breakthrough in training efficiency",
+          "Autonomous research agents",
+          "Cheaper GPUs"
+        ],
+        "later_signals": [
+          "Global compute cap",
+          "Slower data scaling",
+          "Benchmarks plateau"
+        ],
+        "narrative": "Slower climb with governance shaping deployment pathways.",
+        "assumptions": [
+          "Diminishing returns begin by 2030"
+        ]
+      },
+      "calibration": {
+        "p_by_year": {
+          "2027": 0.05,
+          "2030": 0.2,
+          "2035": 0.5,
+          "2040": 0.7
+        },
+        "justification": "Longer timelines due to regulation."
+      },
+      "governance": {
+        "risks": [
+          "Concentration of power",
+          "Safety gaps"
+        ],
+        "governance": [
+          "Third-party evals",
+          "Red-teaming requirements"
+        ]
+      }
+    }
+  ]
+}

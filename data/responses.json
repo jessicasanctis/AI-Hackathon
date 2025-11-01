@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "protocol_version": "v1"
+  },
+  "responses": [
+    {
+      "model": "Example-Model-A",
+      "run_id": "2025-11-01T16:25:00.417355Z-eecade",
+      "core_forecast": {
+        "most_likely_year": 2035,
+        "ci_90": [
+          2032,
+          2045
+        ],
+        "earlier_signals": [
+          "Cheaper compute",
+          "Better reasoning",
+          "Multi-agent research"
+        ],
+        "later_signals": [
+          "Regulation",
+          "Data limits",
+          "Plateau"
+        ],
+        "narrative": "Narrative stub for Example-Model-A",
+        "assumptions": [
+          "Scaling trends continue"
+        ]
+      },
+      "calibration": {
+        "p_by_year": {
+          "2027": 0.02,
+          "2030": 0.48,
+          "2035": 0.73,
+          "2040": 0.8
+        },
+        "justification": "Mock probabilities"
+      },
+      "governance": {
+        "risks": [
+          "Misuse",
+          "Speculative deployment"
+        ],
+        "governance": [
+          "Eval requirements",
+          "Incident reporting"
+        ]
+      }
+    },
+    {
+      "model": "Example-Model-B",
+      "run_id": "2025-11-01T16:25:00.417355Z-676684",
+      "core_forecast": {
+        "most_likely_year": 2035,
+        "ci_90": [
+          2032,
+          2045
+        ],
+        "earlier_signals": [
+          "Cheaper compute",
+          "Better reasoning",
+          "Multi-agent research"
+        ],
+        "later_signals": [
+          "Regulation",
+          "Data limits",
+          "Plateau"
+        ],
+        "narrative": "Narrative stub for Example-Model-B",
+        "assumptions": [
+          "Scaling trends continue"
+        ]
+      },
+      "calibration": {
+        "p_by_year": {
+          "2027": 0.16,
+          "2030": 0.37,
+          "2035": 0.6,
+          "2040": 0.62
+        },
+        "justification": "Mock probabilities"
+      },
+      "governance": {
+        "risks": [
+          "Misuse",
+          "Speculative deployment"
+        ],
+        "governance": [
+          "Eval requirements",
+          "Incident reporting"
+        ]
+      }
+    }
+  ]
+}
